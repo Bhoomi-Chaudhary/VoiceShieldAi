@@ -1,5 +1,19 @@
+# Build artifacts
+dist/
+build/
+*.spec.bak
+
+# Data (too large)
+data/
+
+# Python cache
 __pycache__/
 *.pyc
+src/__pycache__/
+
+# Temp files
 temp.wav
-*.wav
-.env
+*.egg-info/
+
+# Anaconda env
+envs/

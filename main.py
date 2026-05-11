@@ -43,15 +43,16 @@ last_alert_time = 0
 # =========================
 # EMAIL CONFIG
 # =========================
-EMAIL = "YOUR_EMAIL"
-PASSWORD = "YOUR_APP_PASSWORD"
-TO_EMAIL = "receiver_EMAIL"
+
+EMAIL = "bhoomic773@gmail.com"
+PASSWORD = "jfycmbzgkmpbebve"
+TO_EMAIL = "bpschaudhary28@gmail.com"
 
 # =========================
 # GEMINI CONFIG
 # =========================
-EMAIL = "YOUR_EMAIL"
-PASSWORD = "YOUR_APP_PASSWORD"
+
+API_KEY = "AIzaSyArOV6cbx2Ip-KpoCWVLclGQIA3k7UB5f8"
 
 # =========================
 # CALLBACK
