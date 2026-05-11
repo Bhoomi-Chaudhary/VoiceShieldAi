@@ -121,7 +121,9 @@ python main.py
 
 ## Desktop App (Windows)
 
-A standalone Windows executable is available — no Python installation required.
+A standalone Windows executable — no Python installation required.
+
+**[⬇️ Download VoiceShield v1.0](https://github.com/Bhoomi-Chaudhary/VoiceShieldAi/releases/download/v1.0/VoiceShield.zip)**
 
 1. Download and unzip `VoiceShield.zip`
 2. Open `VoiceShield/` folder
